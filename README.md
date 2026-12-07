@@ -1,7 +1,5 @@
 # caroline-whitehouse
 
-**Quantifying Intraspecific Variation in Trembling Aspen Growth Responses to Climate and Disturbance**
-
 Climate change is predicted to increase the frequency and severity of drought across the boreal forest. _Populus tremuloides_ Michx. (trembling aspen) is a foundational species in these ecosystems; however, models predict substantial declines in productivity and habitat suitability under future climates, in part due to increasing drought stress. The effects of drought may be compounded by insect defoliation, another common disturbance affecting trembling aspen. Growth responses to these disturbances are unlikely to be uniform across this widely distributed species, which exhibits substantial phenotypic variation. Instead, responses may be mediated by factors such as provenance, sex, and ploidy.
 
 Although previous research has demonstrated substantial intraspecific variation in growth and adaptation across the species’ range, important uncertainties remain regarding the relative impacts of drought and defoliation, and how sex, ploidy, and climatic transfer influence disturbance resilience and recovery. To address these gaps, my thesis investigates trembling aspen responses to drought and defoliation using reciprocal transplant common garden trials established across three climatically distinct regions of Alberta. Although originally designed for tree improvement, these trials also provide an opportunity to examine genotype × environment interactions influencing responses to drought and defoliation.
